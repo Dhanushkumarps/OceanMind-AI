@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OceanMind AI</title>
+<link rel="stylesheet" href="/static/fonts.css"><link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head><body>
+<header class="topbar"><button id="burger" aria-label="Toggle navigation">☰</button><b>OceanMind</b></header>
+<aside class="side">
+  <div class="brand"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M2 15c3-5 6-5 9 0s6 5 9 0 4-3 4-3" fill="none" stroke="#4fd1d9" stroke-width="2.2" stroke-linecap="round"/><path d="M2 21c3-4 6-4 9 0s6 4 9 0 4-2 4-2" fill="none" stroke="#2b7a8c" stroke-width="2.2" stroke-linecap="round"/><circle cx="19" cy="7" r="3" fill="#ff7a59"/></svg><div><b>OceanMind</b><small>Turning ocean data into ocean intelligence</small></div></div>
+  <nav id="nav">
+    <button data-page="dashboard">Dashboard</button><button data-page="explorer">Ocean Explorer</button>
+    <button data-page="anomalies">Anomalies</button><button data-page="events">Events</button><button data-page="forecast">Forecasting</button>
+    <button data-page="copilot">AI Copilot</button><button data-page="monitoring">Monitoring</button>
+    <button data-page="transparency">Data &amp; Models</button>
+  </nav>
+  <div class="side-foot" id="srcnote"></div>
+</aside>
+<main>
+  <div id="banner" class="banner" hidden></div>
+  <section id="p-dashboard" class="page"></section>
+  <section id="p-explorer" class="page" hidden></section>
+  <section id="p-anomalies" class="page" hidden></section>
+  <section id="p-events" class="page" hidden></section>
+  <section id="p-forecast" class="page" hidden></section>
+  <section id="p-copilot" class="page" hidden></section>
+  <section id="p-monitoring" class="page" hidden></section>
+  <section id="p-transparency" class="page" hidden></section>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<script src="/static/vendor/leaflet/leaflet.js"></script>
+<script src="/static/vendor/plotly.min.js"></script>
+<script src="/static/app.js"></script>
+</body></html>
